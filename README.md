@@ -61,7 +61,7 @@
 | `BurgerCity.slnx` | Решение Visual Studio. |
 | `Properties/` | Дополнительные свойства и ресурсы проекта. |
 
-##📈 UML и use-case таблицы
+## 📈UML и use-case таблицы
 
 
 ![uml-таблица](docs/uml-table.png)
