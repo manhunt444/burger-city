@@ -64,7 +64,7 @@
 ##📈 UML и use-case таблицы
 
 
-![uml-таблицы] (docs/uml.png)
+![uml-таблица](docs/uml-table.png)
 
 
 ![use-case таблица](docs/use-case.png)
