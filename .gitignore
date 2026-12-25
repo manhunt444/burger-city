@@ -1,0 +1,16 @@
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build folders
+[Bb]in/
+[Oo]bj/
+
+# Temporary files
+*.tmp
+*.log
+
+# MacOS
+.DS_Store
