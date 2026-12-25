@@ -69,3 +69,4 @@ namespace BurgerCity.Properties
         }
     }
 }
+
