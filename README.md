@@ -61,6 +61,15 @@
 | `BurgerCity.slnx` | Решение Visual Studio. |
 | `Properties/` | Дополнительные свойства и ресурсы проекта. |
 
+##📈 UML и use-case таблицы
+
+
+![uml-таблицы] (docs/uml.png)
+
+
+![use-case таблица](docs/use-case.png)
+
+
 ## 🧩 Архитектура приложения
 
 ### MainForm
